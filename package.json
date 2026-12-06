@@ -18,7 +18,7 @@
     "test": "vitest run",
     "phishcheck": "tsx src/cli.ts",
     "build:extension": "esbuild extension/src/content.ts --bundle --format=iife --target=chrome110 --minify --outfile=extension/content.js",
-    "package:extension": "npm run build:extension && rm -f phishing-checker-extension.zip && cd extension && zip -q ../phishing-checker-extension.zip manifest.json content.js && cd .. && echo \"Wrote phishing-checker-extension.zip\""
+    "package:extension": "npm run build:extension && rm -f phishing-checker-extension.zip && cd extension && zip -q ../phishing-checker-extension.zip manifest.json content.js icons/*.png && cd .. && echo \"Wrote phishing-checker-extension.zip\""
   },
   "engines": {
     "node": ">=20"

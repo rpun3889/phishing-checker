@@ -19,6 +19,8 @@ After changing the code, rebuild and press the reload arrow on the extension's c
 
 It is built for Gmail in desktop Chrome (and other Chromium browsers). It does not cover Gmail's mobile apps or other mail clients.
 
+To publish it on the Chrome Web Store, follow `store/listing.md`, which has the listing text, the privacy-form answers and the screenshots. The privacy policy is `docs/privacy.html`.
+
 To work on it without a mailbox, run `node extension/dev/server.mjs` and open http://localhost:4319/mail/u/0/, a stand-in Gmail page fed by the sample emails in `test/fixtures`.
 
 ## Command line

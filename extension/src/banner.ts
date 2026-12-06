@@ -84,10 +84,10 @@ export function showError(host: HTMLElement, message: string): void {
 export function showVerdict(host: HTMLElement, verdict: Verdict): void {
   const box = el('div', `box ${verdict.level}`);
   box.setAttribute('role', 'note');
-  box.setAttribute('aria-label', `Phishing check: ${verdict.score} out of 10`);
+  box.setAttribute('aria-label', `Phishing risk: ${verdict.score} out of 10`);
 
   const head = el('div', 'head');
-  head.append(el('span', 'score', `${verdict.score}/10`));
+  head.append(el('span', 'score', `Risk ${verdict.score}/10`));
 
   if (verdict.reasons.length === 0) {
     head.append(el('span', 'muted', 'Phishing check: no warning signs found.'));
