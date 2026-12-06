@@ -1,0 +1,21 @@
+Return-Path: <bounces+881@mail.acme-updates.example>
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@acme-updates.example;
+       spf=pass smtp.mailfrom=bounces+881@mail.acme-updates.example;
+       dmarc=pass header.from=acme-updates.example
+From: Acme Weekly <news@acme-updates.example>
+To: you@example.com
+Subject: This week at Acme: 5 tips for faster builds
+Date: Fri, 04 Dec 2026 12:00:00 +0000
+Message-ID: <j1k2l3@acme-updates.example>
+List-Unsubscribe: <https://click.acme-updates.example/unsub/abc>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><head><style>p { color: #333; }</style></head><body>
+<h1>5 tips for faster builds</h1>
+<p>Our engineering team shares what cut build times in half this quarter.</p>
+<p><a href="https://links.mailtrack.example/c/4f9a?u=881">Read the full post</a></p>
+<p>Also new: <a href="https://click.acme-updates.example/c/webinar">join our December webinar</a>.</p>
+<p><a href="https://click.acme-updates.example/unsub/abc">Unsubscribe</a></p>
+</body></html>

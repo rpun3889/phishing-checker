@@ -1,0 +1,18 @@
+Return-Path: <bounce@mailer-7731.example>
+Authentication-Results: mx.google.com;
+       spf=softfail (google.com: domain of transitioning bounce@mailer-7731.example does not designate 203.0.113.45 as permitted sender) smtp.mailfrom=bounce@mailer-7731.example;
+       dmarc=fail (p=NONE sp=NONE dis=NONE) header.from=paypa1-secure.example
+From: PayPal Security <service@paypa1-secure.example>
+Reply-To: helpdesk@pp-support-desk.example
+To: you@example.com
+Subject: Action required: unusual activity on your account
+Date: Thu, 03 Dec 2026 03:02:55 +0000
+Message-ID: <g7h8i9@mailer-7731.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<p>We noticed unusual activity on your PayPal account and have limited it.</p>
+<p>Please confirm your identity immediately to restore access:</p>
+<p><a href="http://203.0.113.45/paypal/signin">https://www.paypal.com/signin</a></p>
+</body></html>

@@ -1,0 +1,21 @@
+Return-Path: <priya@northwind-energy.example>
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@northwind-energy.example;
+       spf=pass smtp.mailfrom=priya@northwind-energy.example;
+       dmarc=pass header.from=northwind-energy.example
+From: Priya Nair <priya@northwind-energy.example>
+To: you@northwind-energy.example
+Subject: Notes from Tuesday's sync
+Date: Fri, 04 Dec 2026 16:21:00 +0000
+Message-ID: <m4n5o6@northwind-energy.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hi,
+
+Notes from Tuesday are in the usual doc:
+https://docs.google.com/document/d/1AbCdEfGh/edit
+
+Main follow-up is the battery sizing review, which I'll send round next week.
+
+Priya

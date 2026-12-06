@@ -1,0 +1,20 @@
+Return-Path: <dana.whitfield@countyofnowhere-example.gov>
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@countyofnowhere-example.gov header.s=selector1;
+       spf=pass (google.com: domain of dana.whitfield@countyofnowhere-example.gov designates 198.51.100.24 as permitted sender) smtp.mailfrom=dana.whitfield@countyofnowhere-example.gov;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=countyofnowhere-example.gov
+From: Dana Whitfield <dana.whitfield@countyofnowhere-example.gov>
+To: you@example.com
+Subject: Your SendGrid subscription payment failed
+Date: Tue, 01 Dec 2026 09:14:02 +0000
+Message-ID: <a1b2c3@countyofnowhere-example.gov>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<p>Dear customer,</p>
+<p>We were unable to process the latest payment for your SendGrid subscription.
+Your account will be suspended within 24 hours unless you update your billing details.</p>
+<p><a href="https://sendgrid-billing.example-phish.top/login?ref=inv-88213">Update billing details</a></p>
+<p>Thank you,<br>SendGrid Billing Team</p>
+</body></html>

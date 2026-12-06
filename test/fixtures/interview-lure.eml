@@ -1,0 +1,42 @@
+Return-Path: <marcus.lee@talent-novabridge.example>
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@talent-novabridge.example;
+       spf=pass smtp.mailfrom=marcus.lee@talent-novabridge.example;
+       dmarc=pass header.from=talent-novabridge.example
+From: Marcus Lee <marcus.lee@talent-novabridge.example>
+To: you@example.com
+Subject: Senior Backend Engineer opportunity - technical assessment
+Date: Wed, 02 Dec 2026 15:40:11 +0000
+Message-ID: <d4e5f6@talent-novabridge.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b1"
+
+--b1
+Content-Type: text/plain; charset=utf-8
+
+Hi,
+
+I'm a recruiter at NovaBridge Labs and came across your profile. We think you
+would be a strong fit for a Senior Backend Engineer role (remote, $180-220k).
+
+Before the interview we ask every candidate to complete a short take-home
+coding assignment. Please clone the project and run it locally:
+
+  git clone https://bitbucket.org/novabridge-labs/assessment-backend
+  npm install
+  npm start
+
+A copy is attached as well. The archive password is nb2026.
+
+Let me know once it is running and we will schedule the call.
+
+Marcus Lee
+Talent Partner, NovaBridge Labs
+
+--b1
+Content-Type: application/zip; name="assessment-backend.zip"
+Content-Disposition: attachment; filename="assessment-backend.zip"
+Content-Transfer-Encoding: base64
+
+UEsDBAoAAAAAAA==
+--b1--
