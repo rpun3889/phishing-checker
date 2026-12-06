@@ -16,7 +16,9 @@
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "phishcheck": "tsx src/cli.ts"
+    "phishcheck": "tsx src/cli.ts",
+    "build:extension": "esbuild extension/src/content.ts --bundle --format=iife --target=chrome110 --minify --outfile=extension/content.js",
+    "package:extension": "npm run build:extension && rm -f phishing-checker-extension.zip && cd extension && zip -q ../phishing-checker-extension.zip manifest.json content.js && cd .. && echo \"Wrote phishing-checker-extension.zip\""
   },
   "engines": {
     "node": ">=20"
@@ -30,6 +32,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"

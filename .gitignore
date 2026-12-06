@@ -1,5 +1,8 @@
 node_modules/
 dist/
+# Built extension bundle and the zip handed to testers.
+extension/content.js
+phishing-checker-extension.zip
 .env
 .env.*
 *.log

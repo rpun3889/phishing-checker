@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "gmail-mock",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["extension/dev/server.mjs"],
+      "port": 4319
+    }
+  ]
+}

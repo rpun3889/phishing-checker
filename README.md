@@ -2,9 +2,26 @@
 
 Scores an email from 0 (no warning signs) to 10 (almost certainly malicious) and says why in plain language.
 
-This is the scoring engine only. Mail-client integrations (a Gmail labeler, a Chrome extension) will sit on top of it.
+It comes as a command-line tool and as a Chrome extension that shows the score on each email you open in Gmail.
 
-## Use
+## Chrome extension for Gmail
+
+Shows a banner above each email you open: the score, up to three reasons, and what to do. It runs the rules only, inside your browser. The one request it makes is to Gmail itself, for the original message; nothing is sent anywhere else.
+
+To install it for testing:
+
+1. Build it: `npm install && npm run build:extension`. Or, to hand it to someone who has no Node, run `npm run package:extension` and send them `phishing-checker-extension.zip` to unzip.
+2. In Chrome open `chrome://extensions` and turn on **Developer mode** (top right).
+3. Click **Load unpacked** and choose the `extension` folder (or the unzipped folder).
+4. Reload any open Gmail tab, then open an email.
+
+After changing the code, rebuild and press the reload arrow on the extension's card.
+
+It is built for Gmail in desktop Chrome (and other Chromium browsers). It does not cover Gmail's mobile apps or other mail clients.
+
+To work on it without a mailbox, run `node extension/dev/server.mjs` and open http://localhost:4319/mail/u/0/, a stand-in Gmail page fed by the sample emails in `test/fixtures`.
+
+## Command line
 
 ```bash
 npm install
